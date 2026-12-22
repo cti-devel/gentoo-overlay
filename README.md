@@ -30,3 +30,4 @@ emerge --sync cti
 ## Packages
 
 - **cti-apps/fastboot** - Fast BIOS/UEFI bootloader
+- **net-analyzer/nrpe** - Temporary nrpe version upgrade
