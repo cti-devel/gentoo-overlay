@@ -1,2 +1,2 @@
 #!/bin/sh
-date -u +"%Y-%m-%dT%H:%M:%SZ" > timestamp.chk
+LC_ALL=C date -u +"%a, %d %b %Y %H:%M:%S +0000" > "$(dirname "$0")/timestamp.chk"
